@@ -4,7 +4,7 @@
 ## Quick start (Windows)
 1. Install **Python 3.10+** (tick "Add to PATH") and **Node.js 18+**.
 2. Double-click **INSTALL.bat** (needs internet; takes a few minutes).
-3. Double-click **START.bat**. The browser opens at http://127.0.0.1:5173.
+3. Double-click **START.bat**. The browser opens at https://ainaksha.lovable.app.
 4. (Optional) Double-click **SET_API_KEY.bat** to connect real AI, then run START.bat again. Run **CHECK_COPILOT.bat** any time to see why Copilot is or is not using real AI.
 
 ## Demo accounts (password `Demo@123`)
